@@ -2,11 +2,11 @@ Welcome to the Rainbowtable wiki!
 
 # Task distribution
 
-Jasper: implementation of the rainbowtable logic in python
-Marvin: port of python implementation to rust
-Alexander: reduction function, initial wordlist
-Max: reduction function
-Alexandra: test for successful preimage retrieval
+* Jasper: implementation of the rainbowtable logic in python
+* Marvin: port of python implementation to rust
+* Alexander: reduction function, initial wordlist
+* Max: reduction function
+* Alexandra: test for successful preimage retrieval
 
 # Solving the task
 
